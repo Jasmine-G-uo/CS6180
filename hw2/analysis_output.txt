@@ -1,0 +1,89 @@
+     run  E  k  expert_hidden      b  total_params_M  active_params_M  steps  final_val_loss  step_avg_ms
+E=4, k=1  4  1           3072 0.0000         84.9469          28.3238  10000          3.8539       1527.8
+
+plots saved to plots/q2a/
+            run  E  k  expert_hidden       b  total_params_M  active_params_M  steps  final_val_loss  step_avg_ms
+       E=4, k=1  4  1           3072  0.0000         84.9469          28.3238  10000          3.8539       1527.8
+  E=4, k=1, b=1  4  1           3072  1.0000         84.9469          28.3238  10000          3.9919       1491.5
+  E=4, k=1, b=3  4  1           3072  3.0000         84.9469          28.3238  10000          3.9017       1540.3
+ E=4, k=1, b=10  4  1           3072 10.0000         84.9469          28.3238  10000          3.8488       1512.9
+ E=4, k=1, b=30  4  1           3072 30.0000         84.9469          28.3238  10000          3.8860       1522.0
+E=4, k=1, b=100  4  1           3072   100.0         84.9469          28.3238  10000          3.9043       1512.6
+
+plots saved to plots/q2b/
+           run  E  k  expert_hidden       b  total_params_M  active_params_M  steps  final_val_loss  step_avg_ms
+      E=4, k=1  4  1           3072  0.0000         84.9469          28.3238  10000          3.8539       1527.8
+E=4, k=1, b=10  4  1           3072 10.0000         84.9469          28.3238  10000          3.8488       1512.9
+
+plots saved to plots/q2c/
+           run  E  k  expert_hidden       b  total_params_M  active_params_M  steps  final_val_loss  step_avg_ms
+         dense  1  1           3072  0.0000         28.3146          28.3146  10000          3.8656       1357.6
+E=4, k=1, b=10  4  1           3072 10.0000         84.9469          28.3238  10000          3.8488       1512.9
+ E=4, k=1, b=0  4  1           3072  0.0000         84.9469          28.3238  10000          3.8539       1527.8
+
+plots saved to plots/q3/
+           run  E  k  expert_hidden       b  total_params_M  active_params_M  steps  final_val_loss  step_avg_ms
+E=4, k=1, b=10  4  1           3072 10.0000         84.9469          28.3238  10000          3.8488       1512.9
+      E=8, k=2  8  2           1536  0.0000         84.9592          28.3361  10000          3.8189       1532.7
+     E=16, k=4 16  4            768  0.0000         84.9838          28.3607  10000          3.8122       1657.8
+     E=32, k=8 32  8            384  0.0000         85.0330          28.4099  10000          3.8687       1793.7
+
+plots saved to plots/q4/
+        run  E  k  expert_hidden       b  total_params_M  active_params_M  steps  final_val_loss  step_avg_ms
+      dense  1  1           3072  0.0000         28.3146          28.3146  10000          3.8656       1357.6
+    E4k1 b0  4  1           3072  0.0000         84.9469          28.3238  10000          3.8539       1527.8
+    E4k1 b1  4  1           3072  1.0000         84.9469          28.3238  10000          3.9919       1491.5
+    E4k1 b3  4  1           3072  3.0000         84.9469          28.3238  10000          3.9017       1540.3
+   E4k1 b10  4  1           3072 10.0000         84.9469          28.3238  10000          3.8488       1512.9
+   E4k1 b30  4  1           3072 30.0000         84.9469          28.3238  10000          3.8860       1522.0
+  E4k1 b100  4  1           3072   100.0         84.9469          28.3238  10000          3.9043       1512.6
+ E4k1 b0 s1  4  1           3072  0.0000         84.9469          28.3238  10000          3.8658       1513.3
+ E4k1 b1 s1  4  1           3072  1.0000         84.9469          28.3238  10000          3.9821       1542.1
+E4k1 b10 s1  4  1           3072 10.0000         84.9469          28.3238  10000          3.8439       1550.0
+       E8k2  8  2           1536  0.0000         84.9592          28.3361  10000          3.8189       1532.7
+      E16k4 16  4            768  0.0000         84.9838          28.3607  10000          3.8122       1657.8
+      E32k8 32  8            384  0.0000         85.0330          28.4099  10000          3.8687       1793.7
+
+plots saved to plots/all/
+== val loss at selected steps
+dense [4.687, 4.4354, 4.3261, 4.1922, 4.1103, 4.026, 3.9312, 3.8656]
+e4k1 [4.7377, 4.4672, 4.3466, 4.2018, 4.1121, 4.0214, 3.9207, 3.8539]
+e4k1_b1 [4.8048, 4.5996, 4.4889, 4.3658, 4.266, 4.1723, 4.064, 3.9919]
+e4k1_b3 [4.7381, 4.5188, 4.4214, 4.2786, 4.1718, 4.0794, 3.9737, 3.9017]
+e4k1_b10 [4.6712, 4.4269, 4.3238, 4.182, 4.1028, 4.0177, 3.9165, 3.8488]
+e4k1_b30 [4.6692, 4.4393, 4.3415, 4.2055, 4.1163, 4.036, 3.9562, 3.886]
+e4k1_b100 [4.6869, 4.4591, 4.3609, 4.2366, 4.1556, 4.0666, 3.9691, 3.9043]
+e4k1_b0_seed1 [4.7452, 4.4764, 4.3609, 4.2156, 4.1266, 4.0324, 3.9328, 3.8658]
+e4k1_b1_seed1 [4.7832, 4.5682, 4.4622, 4.3415, 4.2459, 4.1565, 4.0551, 3.9821]
+e4k1_b10_seed1 [4.675, 4.4276, 4.31, 4.1806, 4.1137, 4.0192, 3.9112, 3.8439]
+e8k2 [4.6989, 4.4326, 4.3172, 4.1696, 4.0752, 3.9882, 3.8868, 3.8189]
+e16k4 [4.6729, 4.4188, 4.3015, 4.1638, 4.0739, 3.9834, 3.8814, 3.8122]
+e32k8 [4.6883, 4.4397, 4.3274, 4.2056, 4.1241, 4.0365, 3.9376, 3.8687]
+== router stats (mean of last 20 evals); aux grad is unscaled (x0.01 in training)
+e4k1: ce_last=[0.0, 0.0, 0.0, 0.0] aux_last=[0.0237, 0.006, 0.0059, 0.0078] ce_mean_all=0.0000 0.01*aux_mean_all=0.00031 entropy[1k,5k,end]=0.100,0.037,0.032 util_avg_layers[min,max]=1.000,1.000 util_per_layer_minmax=[(np.float64(0.99), np.float64(1.01)), (np.float64(0.99), np.float64(1.01)), (np.float64(0.99), np.float64(1.01)), (np.float64(0.99), np.float64(1.01))]
+e4k1_b1: ce_last=[0.0017, 0.0486, 0.0504, 0.0992] aux_last=[0.4879, 4.3086, 4.719, 2.0043] ce_mean_all=0.0605 0.01*aux_mean_all=0.05482 entropy[1k,5k,end]=0.981,0.894,0.868 util_avg_layers[min,max]=0.758,1.082 util_per_layer_minmax=[(np.float64(0.0), np.float64(1.34)), (np.float64(0.88), np.float64(1.11)), (np.float64(0.83), np.float64(1.08)), (np.float64(0.95), np.float64(1.04))]
+e4k1_b3: ce_last=[0.0021, 0.0754, 0.04, 0.0766] aux_last=[0.7454, 1.7725, 1.5003, 1.2784] ce_mean_all=0.0578 0.01*aux_mean_all=0.02950 entropy[1k,5k,end]=0.936,0.805,0.846 util_avg_layers[min,max]=0.754,1.110 util_per_layer_minmax=[(np.float64(0.0), np.float64(1.35)), (np.float64(0.92), np.float64(1.04)), (np.float64(0.96), np.float64(1.04)), (np.float64(0.9), np.float64(1.19))]
+e4k1_b10: ce_last=[0.0053, 0.0042, 0.005, 0.0057] aux_last=[0.0765, 0.0444, 0.0329, 0.0228] ce_mean_all=0.0079 0.01*aux_mean_all=0.00110 entropy[1k,5k,end]=0.262,0.049,0.019 util_avg_layers[min,max]=0.871,1.265 util_per_layer_minmax=[(np.float64(0.37), np.float64(1.87)), (np.float64(0.89), np.float64(1.06)), (np.float64(0.96), np.float64(1.06)), (np.float64(0.84), np.float64(1.19))]
+e4k1_b30: ce_last=[0.0069, 0.0035, 0.0037, 0.0061] aux_last=[0.0833, 0.0111, 0.0141, 0.0217] ce_mean_all=0.0054 0.01*aux_mean_all=0.00042 entropy[1k,5k,end]=0.052,0.014,0.009 util_avg_layers[min,max]=0.769,1.298 util_per_layer_minmax=[(np.float64(0.0), np.float64(2.2)), (np.float64(0.91), np.float64(1.09)), (np.float64(0.87), np.float64(1.18)), (np.float64(0.74), np.float64(1.18))]
+e4k1_b100: ce_last=[0.007, 0.0039, 0.0044, 0.0056] aux_last=[0.0388, 0.0121, 0.0057, 0.0229] ce_mean_all=0.0052 0.01*aux_mean_all=0.00030 entropy[1k,5k,end]=0.043,0.012,0.007 util_avg_layers[min,max]=0.829,1.216 util_per_layer_minmax=[(np.float64(0.0), np.float64(2.17)), (np.float64(0.92), np.float64(1.13)), (np.float64(0.94), np.float64(1.09)), (np.float64(0.76), np.float64(1.27))]
+e4k1_b0_seed1: ce_last=[0.0, 0.0, 0.0, 0.0] aux_last=[0.0179, 0.0082, 0.0099, 0.0099] ce_mean_all=0.0000 0.01*aux_mean_all=0.00029 entropy[1k,5k,end]=0.104,0.038,0.034 util_avg_layers[min,max]=0.999,1.001 util_per_layer_minmax=[(np.float64(0.99), np.float64(1.02)), (np.float64(1.0), np.float64(1.0)), (np.float64(1.0), np.float64(1.0)), (np.float64(1.0), np.float64(1.01))]
+e4k1_b1_seed1: ce_last=[0.001, 0.068, 0.0053, 0.0949] aux_last=[0.4737, 3.6015, 1.1395, 2.9901] ce_mean_all=0.0527 0.01*aux_mean_all=0.03933 entropy[1k,5k,end]=0.962,0.922,0.836 util_avg_layers[min,max]=0.747,1.099 util_per_layer_minmax=[(np.float64(0.99), np.float64(1.01)), (np.float64(0.0), np.float64(1.39)), (np.float64(0.99), np.float64(1.01)), (np.float64(0.98), np.float64(1.02))]
+e4k1_b10_seed1: ce_last=[0.0044, 0.0046, 0.0045, 0.0061] aux_last=[0.0535, 0.0274, 0.028, 0.0087] ce_mean_all=0.0088 0.01*aux_mean_all=0.00122 entropy[1k,5k,end]=0.311,0.047,0.017 util_avg_layers[min,max]=0.728,1.326 util_per_layer_minmax=[(np.float64(0.0), np.float64(2.08)), (np.float64(0.95), np.float64(1.06)), (np.float64(0.95), np.float64(1.08)), (np.float64(0.8), np.float64(1.16))]
+e8k2: ce_last=[0.0686, 0.0569, 0.0855, 0.0981] aux_last=[0.7151, 0.4482, 0.3209, 0.7785] ce_mean_all=0.0811 0.01*aux_mean_all=0.00670 entropy[1k,5k,end]=0.534,0.495,0.521 util_avg_layers[min,max]=0.940,1.066 util_per_layer_minmax=[(np.float64(0.89), np.float64(1.17)), (np.float64(0.95), np.float64(1.12)), (np.float64(0.85), np.float64(1.16)), (np.float64(0.78), np.float64(1.18))]
+e16k4: ce_last=[0.117, 0.0668, 0.0884, 0.1254] aux_last=[1.1294, 0.5115, 0.5613, 1.3796] ce_mean_all=0.1038 0.01*aux_mean_all=0.01031 entropy[1k,5k,end]=0.711,0.763,0.820 util_avg_layers[min,max]=0.674,1.218 util_per_layer_minmax=[(np.float64(0.0), np.float64(1.56)), (np.float64(0.91), np.float64(1.13)), (np.float64(0.89), np.float64(1.29)), (np.float64(0.56), np.float64(1.55))]
+e32k8: ce_last=[0.1441, 0.1009, 0.0442, 0.1583] aux_last=[0.6463, 0.5416, 0.3927, 0.8351] ce_mean_all=0.1145 0.01*aux_mean_all=0.00850 entropy[1k,5k,end]=0.793,0.785,0.800 util_avg_layers[min,max]=0.632,1.135 util_per_layer_minmax=[(np.float64(0.0), np.float64(1.37)), (np.float64(0.8), np.float64(1.16)), (np.float64(0.0), np.float64(1.16)), (np.float64(0.61), np.float64(1.35))]
+== equal wall-clock
+time budget = final time of dense = 3.767 h
+   dense: val@T=3.8656 (run ends at 3.767 h)
+   e4k1: val@T=3.9333 (run ends at 4.240 h)
+   e4k1_b10: val@T=3.9197 (run ends at 4.198 h)
+   e8k2: val@T=3.9028 (run ends at 4.253 h)
+   e16k4: val@T=3.9674 (run ends at 4.600 h)
+   e32k8: val@T=4.0870 (run ends at 4.977 h)
+time budget = final time of e4k1_b10 = 4.198 h
+   dense: val@T=3.8656 (run ends at 3.767 h)
+   e4k1: val@T=3.8562 (run ends at 4.240 h)
+   e4k1_b10: val@T=3.8488 (run ends at 4.198 h)
+   e8k2: val@T=3.8221 (run ends at 4.253 h)
+   e16k4: val@T=3.8703 (run ends at 4.600 h)
+   e32k8: val@T=3.9950 (run ends at 4.977 h)
