@@ -1,0 +1,1 @@
+vllm:generation_tokens_total{engine="0",model_name="/scratch/guo.jiayin/hw3/hf_cache/hub/models--Qwen--Qwen1.5-MoE-A2.7B-Chat/snapshots/ec052fda178e241c7c443468d2fa1db6618996be"} 48699.0
