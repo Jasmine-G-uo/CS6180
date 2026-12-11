@@ -12,6 +12,7 @@ Run on Explorer, one Tesla V100-SXM2-32GB per job, vllm 0.11.0.
 | `make_requests.py` | fixed request bodies for problems 3-5 (`reqs/`, and `reqs_rp1/` with `repetition_penalty=1.0` for problem 5) |
 | `bench.sh` | curl timing: warm-up + 7 repeats (problem 3), 48 requests at each concurrency with `xargs -P` (problems 4-5) |
 | `patch/sitecustomize.py` | raises torch.compile's recompile limit for the server (FlexAttention crashed after 8 recompiles) |
+| `score_p5.py`, `score_p5_job.sh` | problem 5 accuracy check: scores the c=1 answers of every P5 config with human-eval (CPU job) |
 | `make_figures.py` | tables and plots in `figures/` from `results/` |
 | `analyze_bench.py` | quick OTPS summary of one or more bench directories |
 

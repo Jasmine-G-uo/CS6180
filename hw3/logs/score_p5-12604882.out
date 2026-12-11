@@ -1,0 +1,35 @@
+Reading samples...
+0it [00:00, ?it/s]48it [00:00, 15615.19it/s]
+Running test suites...
+  0%|          | 0/48 [00:00<?, ?it/s] 19%|█▉        | 9/48 [00:00<00:00, 83.05it/s] 56%|█████▋    | 27/48 [00:00<00:00, 136.53it/s] 88%|████████▊ | 42/48 [00:00<00:00, 140.65it/s]100%|██████████| 48/48 [00:00<00:00, 141.20it/s]
+Writing results to results/p5/accuracy/baseline_c1_samples.jsonl_results.jsonl...
+  0%|          | 0/48 [00:00<?, ?it/s]100%|██████████| 48/48 [00:00<00:00, 8623.60it/s]
+baseline {'pass@1': 0.6666666666666666, 'passed': 32, 'n': 48, 'hit_max_tokens': 0}
+Reading samples...
+0it [00:00, ?it/s]48it [00:00, 6561.08it/s]
+Running test suites...
+  0%|          | 0/48 [00:00<?, ?it/s] 33%|███▎      | 16/48 [00:00<00:00, 155.68it/s] 69%|██████▉   | 33/48 [00:00<00:00, 158.04it/s]100%|██████████| 48/48 [00:00<00:00, 165.46it/s]
+Writing results to results/p5/accuracy/baseline_again_c1_samples.jsonl_results.jsonl...
+  0%|          | 0/48 [00:00<?, ?it/s]100%|██████████| 48/48 [00:00<00:00, 8361.09it/s]
+baseline_again {'pass@1': 0.6666666666666666, 'passed': 32, 'n': 48, 'hit_max_tokens': 0}
+Reading samples...
+0it [00:00, ?it/s]48it [00:00, 5803.26it/s]
+Running test suites...
+  0%|          | 0/48 [00:00<?, ?it/s] 31%|███▏      | 15/48 [00:00<00:00, 148.26it/s] 67%|██████▋   | 32/48 [00:00<00:00, 160.12it/s]100%|██████████| 48/48 [00:00<00:00, 162.68it/s]
+Writing results to results/p5/accuracy/ngram_c1_samples.jsonl_results.jsonl...
+  0%|          | 0/48 [00:00<?, ?it/s]100%|██████████| 48/48 [00:00<00:00, 4203.85it/s]
+ngram {'pass@1': 0.6666666666666666, 'passed': 32, 'n': 48, 'hit_max_tokens': 0}
+Reading samples...
+0it [00:00, ?it/s]48it [00:00, 5875.75it/s]
+Running test suites...
+  0%|          | 0/48 [00:00<?, ?it/s] 33%|███▎      | 16/48 [00:00<00:00, 154.38it/s] 67%|██████▋   | 32/48 [00:00<00:00, 148.25it/s]100%|██████████| 48/48 [00:00<00:00, 154.98it/s]
+Writing results to results/p5/accuracy/triton_c1_samples.jsonl_results.jsonl...
+  0%|          | 0/48 [00:00<?, ?it/s]100%|██████████| 48/48 [00:00<00:00, 3444.31it/s]
+triton {'pass@1': 0.6875, 'passed': 33, 'n': 48, 'hit_max_tokens': 0}
+Reading samples...
+0it [00:00, ?it/s]48it [00:00, 6401.89it/s]
+Running test suites...
+  0%|          | 0/48 [00:00<?, ?it/s] 31%|███▏      | 15/48 [00:00<00:00, 147.54it/s] 71%|███████   | 34/48 [00:00<00:00, 166.68it/s]100%|██████████| 48/48 [00:00<00:00, 166.23it/s]
+Writing results to results/p5/accuracy/triton_ngram_c1_samples.jsonl_results.jsonl...
+  0%|          | 0/48 [00:00<?, ?it/s]100%|██████████| 48/48 [00:00<00:00, 6247.72it/s]
+triton_ngram {'pass@1': 0.6458333333333334, 'passed': 31, 'n': 48, 'hit_max_tokens': 0}

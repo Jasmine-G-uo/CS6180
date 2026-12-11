@@ -1,0 +1,32 @@
+{
+ "baseline": {
+  "pass@1": 0.6666666666666666,
+  "passed": 32,
+  "n": 48,
+  "hit_max_tokens": 0
+ },
+ "baseline_again": {
+  "pass@1": 0.6666666666666666,
+  "passed": 32,
+  "n": 48,
+  "hit_max_tokens": 0
+ },
+ "ngram": {
+  "pass@1": 0.6666666666666666,
+  "passed": 32,
+  "n": 48,
+  "hit_max_tokens": 0
+ },
+ "triton": {
+  "pass@1": 0.6875,
+  "passed": 33,
+  "n": 48,
+  "hit_max_tokens": 0
+ },
+ "triton_ngram": {
+  "pass@1": 0.6458333333333334,
+  "passed": 31,
+  "n": 48,
+  "hit_max_tokens": 0
+ }
+}
